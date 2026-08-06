@@ -56,7 +56,7 @@ Statistics from real-vehicle tests (errors relative to the reference trajectory;
 | Pitch | 0.7533 | 0.1097 | 2.5593 |
 | Heading | 0.9920 | 0.0891 | 3.0091 |
 
-### Underground Parking Scenario (10+ min driving)
+### Urban Comprehensive Scenario (incl. underground parking; 10+ min driving)
 
 **Attitude accuracy:**
 
