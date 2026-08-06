@@ -24,8 +24,8 @@ The design targets **ultra-low cost** as a core goal, choosing cost-effective do
 | Component | Part | Reference Cost (volume) |
 |-----------|------|-------------------------|
 | MCU | Cortex-M4 domestic series (e.g. GD32F303) | ≈ ¥5 |
-| GNSS | Zhongke Micro AT9850, full-constellation dual-band | ¥5–9 |
-| IMU | QST QMI8658A 6-axis | ¥4–6 |
+| GNSS |  AT9850, full-constellation dual-band | ¥5–9 |
+| IMU | QST QMI8658B 6-axis | ¥4–6 |
 
 - Core 3 chips total **under ¥15**
 - Full board BOM (incl. GNSS antenna, power, PCB, etc.) approx. **¥25–40**
